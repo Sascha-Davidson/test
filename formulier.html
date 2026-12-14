@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Formulier</title>
+  </head>
+  <body>
+    <main class="card">
+      <button type="button" id="backButton" class="button link">&larr; Terug</button>
+
+      <h1>Formulier</h1>
+      <label for="valueInput">Waarde</label>
+      <input id="valueInput" type="text" placeholder="Typ hier iets..." autocomplete="off">
+    </main>
+
+    <dialog id="backWarning">
+      <h3>Pagina verlaten?</h3>
+      <p>Je hebt wijzigingen die nog niet zijn opgeslagen. Wat wil je doen?</p>
+
+      <div class="actions">
+        <button type="button" id="cancelLeave" class="button">Annuleren</button>
+        <button type="button" id="leaveWithoutSaving" class="button danger">Verlaten zonder opslaan</button>
+        <button type="button" id="leaveAndSave" class="button primary">Verlaten en opslaan</button>
+      </div>
+    </dialog>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
